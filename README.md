@@ -1,6 +1,6 @@
 # Bike-sales-excel-dashboard
 
-![Dashboard Preview](Screenshot-2026-12-12-131100.png)
+![Dashboard Preview](Screenshot 2026-12-12 131100.png)
 
 This is an interactive Excel dashboard analyzing customer demographics, income, commute distance, and age brackets to help identify the key factors driving bike purchases.
 
